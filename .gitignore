@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*/__pycache__/
+
+# Manim rendered media and cache
+media/
+_media/
+*.mp4
+*.png
+*.gif
+
+# LaTeX temporary files
+tex_files/
+*.aux
+*.log
+*.dvi
+*.out
+
+# Operating system and editor files
+.DS_Store
+.idea/
+.vscode/
