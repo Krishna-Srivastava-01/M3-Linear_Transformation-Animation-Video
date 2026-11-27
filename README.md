@@ -13,7 +13,7 @@ A 5-minute mathematical animation explainer developed with **Manim Community Edi
 - **URN:** E25B070641
 - **Target Resolution:** $1920 \times 1080$ (1080p), 30 FPS, 16:9 Aspect Ratio
 - **Total Duration:** 299.47 seconds (~5 minutes) across 6 independently renderable scenes.
-
+- **Video Link:** https://drive.google.com/file/d/1TojvGPyF_Q3qUjWPYBU9X1xnnNODhWA-/view?usp=sharing
 ---
 
 ## 2. Mathematical Framework
